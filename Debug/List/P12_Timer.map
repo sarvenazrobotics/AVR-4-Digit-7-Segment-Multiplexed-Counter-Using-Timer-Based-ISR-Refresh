@@ -1,0 +1,26 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+seg                                                                               0x0300      10
+counter                                                                           0x030A       2
+digits                                                                            0x030C       4
+current_digit                                                                     0x0310       1
+timer2_ticks                                                                      0x0311       1
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+main                                                                              0x0006C     17
+put_7seg                                                                          0x0007D     75
+timer0_ovf                                                                        0x000C8     74
+timer_init                                                                        0x00112     12
+update_digits                                                                     0x0011E     55
+timer2_ovf                                                                        0x00155     58
