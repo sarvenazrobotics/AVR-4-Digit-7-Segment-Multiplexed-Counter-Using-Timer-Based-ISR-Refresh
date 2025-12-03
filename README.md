@@ -23,3 +23,5 @@ A real-time, interrupt-driven 4-digit 7-segment counter implemented on the **ATm
 - Clock: Default internal (1 MHz) or external (adjust timer reload values if needed)
 
 > Designed by Sarve — embedded C for AVR microcontrollers.
+> <img width="584" height="277" alt="image" src="https://github.com/user-attachments/assets/9731d751-8a66-4e93-b0b2-a1d8468a17d8" />
+
